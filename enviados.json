@@ -1,7 +1,8 @@
 {
-  "revisado": "2026-12-03",
+  "revisado": "2026-12-04",
   "ciudad": "Buenos Aires",
   "enviados": {
-    "2026-12-07|Calor extremo": 1
+    "2026-12-07|Calor extremo": 1,
+    "2026-12-10|Crecida de ríos": 1
   }
 }
