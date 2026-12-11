@@ -1,14 +1,11 @@
 {
-  "revisado": "2026-12-10",
+  "revisado": "2026-12-11",
   "ciudad": "Buenos Aires",
   "enviados": {
-    "2026-12-10|Crecida de ríos": 1,
     "2026-12-11|Rayos": 2,
-    "2026-12-10|Rayos": 1,
     "2026-12-13|Rayos": 1,
     "2026-12-13|Granizo": 1,
     "2026-12-14|Rayos": 1,
-    "2026-12-10|Vientos fuertes": 1,
     "2026-12-14|Granizo": 1
   }
 }
