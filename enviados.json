@@ -1,21 +1,22 @@
 {
-  "revisado": "2026-12-17",
+  "revisado": "2026-12-18",
   "ciudad": "Buenos Aires",
   "enviados": {
     "2026-12-18|Rayos": 2,
     "2026-12-20|Rayos": 2,
     "2026-12-21|Rayos": 2,
-    "2026-12-18|Tormentas severas": 1,
+    "2026-12-18|Tormentas severas": 2,
     "2026-12-21|Tormentas severas": 2,
     "2026-12-21|Granizo": 2,
     "2026-12-23|Rayos": 2,
-    "2026-12-17|Rayos": 2,
-    "2026-12-17|Granizo": 1,
     "2026-12-22|Tormentas severas": 2,
     "2026-12-22|Rayos": 2,
     "2026-12-22|Granizo": 1,
-    "2026-12-20|Tormentas severas": 1,
+    "2026-12-20|Tormentas severas": 2,
     "2026-12-23|Tormentas severas": 2,
-    "2026-12-23|Granizo": 1
+    "2026-12-23|Granizo": 1,
+    "2026-12-18|Granizo": 1,
+    "2026-12-20|Granizo": 1,
+    "2026-12-24|Rayos": 2
   }
 }
