@@ -1,10 +1,7 @@
 {
-  "revisado": "2026-12-30",
+  "revisado": "2026-12-31",
   "ciudad": "Buenos Aires",
   "enviados": {
-    "2026-12-30|Rayos": 2,
-    "2026-12-30|Tormentas severas": 1,
-    "2026-12-31|Rayos": 1,
-    "2026-12-30|Granizo": 2
+    "2026-12-31|Rayos": 1
   }
 }
