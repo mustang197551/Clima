@@ -1,8 +1,10 @@
 {
-  "revisado": "2027-01-01",
+  "revisado": "2027-01-02",
   "ciudad": "Buenos Aires",
   "enviados": {
     "2027-01-06|Rayos": 2,
-    "2027-01-07|Rayos": 2
+    "2027-01-07|Rayos": 2,
+    "2027-01-07|Tormentas severas": 2,
+    "2027-01-07|Granizo": 1
   }
 }
